@@ -11,6 +11,19 @@
     ],
     "gds": [
         {
+            "al": "https://raw.githubusercontent.com/gpList/picList-up1/master/luluboxsuper/com.miniclip.soccerstars/com.miniclip.soccerstars.png",
+            "ae": 0,
+            "dl": "",
+            "id": "0",
+            "ne": "Soccer Stars",
+            "oe": "",
+            "pe": "com.miniclip.soccerstars",
+            "pl": "https://www.dropbox.com/scl/fi/xz56hoj7vg625drylos2l/plugin.json?rlkey=y97jiell34ugfkc7vldh3gdor&dl=1",
+            "pl2": "https://www.dropbox.com/scl/fi/558e0n8192z1y728nasnm/plugin.json?rlkey=2b6xr46d0k462us8atzna0043&dl=1",
+            "vn": true,
+            "vr": 0
+        },
+        {
             "al": "",
             "ae": 0,
             "dl": "",
@@ -368,18 +381,6 @@
             "oe": "",
             "pe": "com.google.android.youtube",
             "pl": "https://www.dropbox.com/scl/fi/r53q1np9tf8inh25oim6o/plugin.json?rlkey=ba0njffe05m5l2zvnwxq9ted1&dl=1",
-            "vn": true,
-            "vr": 0
-        },
-        {
-            "al": "https://raw.githubusercontent.com/gpList/picList-up1/master/luluboxsuper/com.miniclip.soccerstars/com.miniclip.soccerstars.png",
-            "ae": 0,
-            "dl": "",
-            "id": "31",
-            "ne": "Soccer Stars",
-            "oe": "",
-            "pe": "com.miniclip.soccerstars",
-            "pl": "https://www.dropbox.com/scl/fi/xz56hoj7vg625drylos2l/plugin.json?rlkey=y97jiell34ugfkc7vldh3gdor&dl=1",
             "vn": true,
             "vr": 0
         },
